@@ -1,0 +1,151 @@
+*{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+}
+html, body{
+      height: 100%;
+      width: 100%;
+      font-family: "Karla", sans-serif;
+}
+html{
+      font-size: 16px;
+}
+body{
+      background-color: hsl(148, 38%, 91%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+}
+main{
+      background-color: white;
+      width: 38%;
+      border-radius: 5px;
+}
+h1{
+      width: 90%;
+      font-size: 1.5rem;
+}
+.innercontainer, .contact{
+      width: 95%;
+      margin: 1rem auto;
+      border: 1px solid black;
+}
+.names{
+      display: flex;
+      justify-content: space-between;
+}
+.firstname, .lastname{
+      width: 49%;
+      font-size: 0.9rem;
+      position: relative;
+}
+.emaillabel, .querylabel, .messagelabel{
+      font-size: 0.9rem;
+}
+
+input{
+      margin-top: 0.5em;
+}
+.firstnameinput, .lastnameinput, .email>input, .message input{
+      width: 100%;
+      padding: 0.4em 1em;
+      font-size: 1rem;
+      font-weight: 400;
+      border-radius: 5px;
+      border: 1px solid grey;
+      outline: none;
+}
+.firstnameinput:focus, .lastnameinput:focus, .email>input:focus, .consent input:focus, .message textarea:focus{
+       border-color: green;
+}
+.email{
+      position: relative;
+}
+.left, .right{
+      border: 1px solid black;
+}
+.radio{
+      display: flex;
+      justify-content: space-between;
+}
+.left, .right{
+      width: 49%;
+      display: flex;
+      align-items: center;
+      padding: 0.4em 1em;
+      border-radius: 5px;
+      border-color: grey;
+
+}
+.query{
+      position: relative;
+}
+.query p{
+      margin-bottom: 0.5em;
+}
+.left input, .right input{
+      margin: auto 0.1em;
+      margin-left: -0.5em;
+      margin-right: 1em;
+      width: 0.9rem;
+      height: 1rem;
+}
+.left label, .right label{
+      font-size: 0.9rem;
+
+}
+.message textarea{
+      width: 100%;
+      height: 5em;
+      padding: 0.7em 0.8em;
+      outline: none;
+      border-radius: 5px;
+      resize: none;
+}
+.message p{
+      margin-bottom: 0.5em;
+}
+.consent{
+      border: 1px solid black;
+      display: flex;
+      align-items: center;
+      margin-top: 1em;
+      margin-bottom: 1.4em;
+}
+.consent input{
+      margin: auto 0.7em;
+}
+.submit{
+      width: 100%;
+      height: 2.5em;
+      color: white;
+      background-color: hsl(169, 63%, 17%);
+      border: none;
+      outline: none;
+      border-radius: 5px;
+}
+.names, .email, .query, .message{
+      margin-bottom:1.5em;
+      position:relative;
+}
+.consent{
+      position: relative;
+      margin-bottom: 2em;
+}
+span{
+      margin-left: 0.5em;
+      font-size: 0.8rem;
+}
+.hide {
+      color: red;
+      position:absolute;
+      bottom: 0;
+      border: 1px solid black;
+      left: 0;
+      margin-bottom:-1.5em;
+      font-size: 0.6rem;
+      display: none;
+}
+
+

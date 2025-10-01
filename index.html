@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+    </style>
+  <title>Frontend Mentor | Contact form</title>
+
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+<main>
+  <div class="contact">
+    <h1>Contact Us</h1>
+  </div>
+  
+  <div class="innercontainer">
+    <form action="">
+      <div class="names">
+        <div class="firstname">
+          <label for="firsttname">First Name<span style="color:black">*</span></label><br><input type="text" class="firstnameinput" required>
+          <span class="hide">This field is required</span>
+        </div>
+        <div class="lastname">
+          <label for="lastname">Last Name<span style="color:black">*</span></label><br><input type="text" class="lastnameinput" required>
+          <span class="hide">This field is required</span>
+        </div>
+      </div>
+      <div class="email">
+        <label for="email" class="emaillabel">Email Address <span style="color:black">*</span></label><br><input type="email">
+        <span class="hide">Please enter a valid email address</span>
+      </div>
+      <div class="query">
+       <p class="querylabel">Query Type<span style="color:black">*</span></p>
+       <div class="radio">
+        <div class="left"><input type="radio" name="query" id="general" value="general"><label for="query">General Enquiry</label></div>
+        <div class="right"><input type="radio" name="query" id="support" value="support"><label for="query">Support request</label></div>
+        <span class="hide">PLease select a query type</span>
+       </div>
+       
+      </div>
+      <div class="message">
+        <p class="messagelabel">Message<span style="color:black">*</span></p>
+        <textarea name="" id=""></textarea>
+        <span class="hide">This field is required</span>
+      </div>
+      <div class="consent">
+        <input type="checkbox"><label for="consent">I consent to being contacted by the team<span style="color:black">*</span></label>
+        <span class="hide">To submit this form, please consent to being contacted</span>
+      </div>
+      <button class="submit">Submit</button>
+      
+    </form>
+  </div>
+</main>
+  <!-- Contact Us
+
+  First Name
+  This field is required
+
+  Last Name
+  This field is required
+
+  Email Address
+  Please enter a valid email address
+  This field is required
+
+  Query Type
+  General Enquiry
+  Support Request
+  Please select a query type
+
+  Message
+  This field is required
+
+  I consent to being contacted by the team
+  To submit this form, please consent to being contacted
+
+  Submit
+
+  Message Sent!
+  Thanks for completing the form. We'll be in touch soon!
+   -->
+  
+</body>
+<script src="index.js"></script>
+</html>
